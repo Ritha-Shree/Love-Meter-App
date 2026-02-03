@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Compatibility Index💖 </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>💖 Love Meter 💖</h1>
+        <p>Will it be true love or a disaster?</p>
+        
+        <div class="input-group">
+            <input type="text" id="name1" placeholder="Your Name">
+            <span class="plus">❤️</span>
+            <input type="text" id="name2" placeholder="Their Name">
+        </div>
+        
+        <button onclick="calculateLove()">Reveal Destiny</button>
+
+        <div id="result" class="hidden">
+            <h2 id="percentage">0%</h2>
+            <p id="message">Analyzing...</p>
+        </div>
+    </div>
+
+    <audio id="sound-win" src="win.mp3"></audio>
+    <audio id="sound-fail" src="fail.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
